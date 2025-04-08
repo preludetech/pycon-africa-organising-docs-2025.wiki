@@ -30,6 +30,7 @@ These are long documents, so you might want to only focus on docs relating to yo
 - [[Team: Communications]]
 - [[Team: Venue]]
 - [[Team: Audio Visual]]
+- [[Team: Social]]
 
 ## Misc roles
 
