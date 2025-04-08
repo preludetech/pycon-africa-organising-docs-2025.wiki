@@ -4,6 +4,17 @@ This wiki aims to make sense of the PyCon Africa organisation structure. The org
 
 Certain workloads are important to multiple teams, but are are executed by a single team. 
 
+## Userful resources 
+
+We do not need to invent everything here. We can rely on documented practes from other conferences.
+
+Read through the following:
+
+- https://lessobvious.cc/
+- https://djangocon.github.io/djangocon-us-docs/
+
+These are long documents, so you might want to only focus on docs relating to your team or workload.
+
 ## Teams 
 
 - [[Team: Website]]
