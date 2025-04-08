@@ -4,3 +4,6 @@ This wiki aims to make sense of the PyCon Africa organisation structure. The org
 
 Certain workloads are important to multiple teams, but are are executed by a single team. 
 
+## Teams 
+
+- [[Team: Tech Support]]
