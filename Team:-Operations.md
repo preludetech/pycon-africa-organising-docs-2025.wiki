@@ -6,3 +6,4 @@
 - [[Workload: Swag packing]]
 - [[Workload: Swag distribution]]
 - [[Workload: Name badges]]
+- [[Workload: Call people in for talks]] - Get a big bell to get everyone's attention 
