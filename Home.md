@@ -19,3 +19,7 @@ Certain workloads are important to multiple teams, but are are executed by a sin
 - [[Team: Communications]]
 - [[Team: Venue]]
 - [[Team: Audio Visual]]
+
+## Misc roles
+
+- [[Role: Conference chair]]
