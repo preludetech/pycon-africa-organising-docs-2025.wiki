@@ -1,6 +1,6 @@
 # Responsabilities 
 
-- [[Workload: Ticketing]] - set up tickets, make sure that communication and website teams know about it
+- [[Workload: Ticketing]] - set up tickets, make sure that communication and website teams know about it. If sold out, set up ticket waiting list
 - [[Workload: Registration desk]]
 - [[Workload: Swag orders]]
 - [[Workload: Swag packing]]
