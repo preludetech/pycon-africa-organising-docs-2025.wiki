@@ -7,3 +7,5 @@
 - [[Workload: Swag distribution]]
 - [[Workload: Name badges]]
 - [[Workload: Call people in for talks]] - Get a big bell to get everyone's attention 
+- [[Workload: Organise photographer]]
+- [[Workload: Possibly organise childcare]] - will need to consider child policy, also space at the venue for breastfeeding etc
