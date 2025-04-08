@@ -5,3 +5,4 @@
 - [[Workload: Swag orders]]
 - [[Workload: Swag packing]]
 - [[Workload: Swag distribution]]
+- [[Workload: Name badges]]
