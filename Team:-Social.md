@@ -1,0 +1,3 @@
+- Set up social events
+- Make mechanism for people to set up their own outings and adventures. MAke sure this is clear to people
+- Make sure that the remote attendees have a good, connecting experience
