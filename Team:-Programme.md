@@ -5,4 +5,4 @@
 - [[Workload: Decide on which keynote speakers we should invite]]
 - [[Workload: Invite keynote speakers]] - May need to rely on various personal connections, wont need to reach out to everyone directly, just make sure it is done
 - [[Workload: Configure CFP process]] Work with website team
-- [[Workload: Review proposals]] - This will require many people. Manage the process
+- [[Workload: Review proposals]] - This will require many people. Manage the process. Review the system, handle reviewer applications, onboard reviewers, etc 
